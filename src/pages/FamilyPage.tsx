@@ -1,4 +1,5 @@
 import { weeklySchedule } from '../content';
+import { images } from '../images';
 import { useLocale } from '../i18n/locale';
 import { ClassGrid } from '../sections/ClassGrid';
 import { PageIntro } from '../sections/PageIntro';
@@ -10,7 +11,12 @@ export function FamilyPage() {
   const { t } = useLocale();
   return (
     <>
-      <PageIntro title={t.family.title} lead={t.family.lead} tone="family" />
+      <PageIntro
+        title={t.family.title}
+        lead={t.family.lead}
+        tone="family"
+        image={{ ...images.familyIntro, alt: t.family.introImageAlt, caption: t.common.aiImage }}
+      />
       <Section title={t.family.rulesTitle}>
         <ul className={list.list}>
           {t.family.rules.map((r) => (
