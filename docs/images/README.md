@@ -36,3 +36,16 @@ All photos on the site are **generated with AI** (Higgsfield) for this portfolio
 > Sharp, realistic editorial photo of a bright, minimal movement studio. Plain white walls with no interior details, light natural wooden floor, soft daylight from the side, gentle shadows, natural colours. Two children about 8 years old play in their own black fabric aerial hammocks, hung low above a large black gymnastic mat, as big as a bed and about as thick as a hand; the mat extends well beyond the hammocks on all sides. The girl hangs upside down: the fabric is only under her hips, her legs open in a wide V in the air, her arms reach down towards the mat, her ponytail hangs down, and she laughs. The boy flies like a superhero: he lies on his stomach on the fabric, which is only under his hips, arms stretched straight forward, legs straight back, and he smiles. They wear light grey sports clothes. Each hammock is one smooth piece of fabric rising in two clean vertical bands to the ceiling, clearly separate from the children's hair, arms and legs. In the background, slightly right, a black aerial hoop hangs from the ceiling. In the corner, a tall areca palm in a tall dark grey pot with a vertical ribbed texture. Joyful, energetic and safe mood of a supervised kids' class. No text, no logos.
 
 - **Lesson:** fabric touching the body in one place (under the hips) gave far fewer AI errors than seated, wrapped poses.
+
+### Family intro — `family-intro-*.webp`
+
+- **Tool / model:** Higgsfield, GPT Image 2.6 Sunburst, 4:3, chosen by Martyna (2026-11-29)
+- **Used in:** `FamilyPage` → `PageIntro` with `imageLayout="side"`
+- **Prompt:** the family prompt with the hammock-tension paragraph ("Each hammock carries the full weight of its person: the fabric is pulled taut into a deep, tight U-shaped sling under the hips…"); exact final wording to be confirmed by Martyna.
+- **Lesson:** describing the visible signs of tension (straight bands in a V, tight U-shaped sling, tension folds, adult hanging lower than the child) works; "the hammock is taut" alone does not.
+
+### Adults intro — `adults-intro-*.webp`
+
+- **Tool / model:** Higgsfield, GPT Image 2.6 Sunburst, 4:3, chosen by Martyna (2026-11-29)
+- **Used in:** `AdultsPage` → `PageIntro` with `imageLayout="side"`
+- **Prompt:** the Adults hoop prompt (woman sitting on the bottom bar of a black aerial hoop, one hand on the hoop, other arm extended, light grey clothes, empty black hammock in the background); exact final wording to be confirmed by Martyna.

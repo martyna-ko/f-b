@@ -103,12 +103,14 @@
       "Z rodzicem, innym członkiem rodziny lub dowolnym dorosłym opiekunem",
       "Może przyjść kilkoro dorosłych i kilkoro dzieci razem"
     ],
-    "classesTitle": "Kiedy"
+    "classesTitle": "Kiedy",
+    "introImageAlt": "Uśmiechnięta mama i jej mała córka siedzą obok siebie w czarnych hamakach nad dużym czarnym materacem i śmieją się do siebie."
   },
   "adults": {
     "title": "Zajęcia dla dorosłych",
     "lead": "Koła, hamaki i handstand w kameralnych grupach. Zapraszamy na każdym poziomie.",
-    "classesTitle": "Zajęcia w tym sezonie"
+    "classesTitle": "Zajęcia w tym sezonie",
+    "introImageAlt": "Kobieta z gracją siedzi na czarnym kole aerial nad dużym czarnym materacem, z wyciągniętą ręką; w tle hamak i palma."
   },
   "schedule": {
     "title": "Grafik tygodniowy",

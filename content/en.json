@@ -106,12 +106,14 @@
       "With a parent, another family member or any adult in charge of the child",
       "Several adults and several children can come together"
     ],
-    "classesTitle": "When"
+    "classesTitle": "When",
+    "introImageAlt": "A smiling mother and her young daughter sit side by side in black aerial hammocks above a large black safety mat, laughing at each other."
   },
   "adults": {
     "title": "Classes for adults",
     "lead": "Aerial hoop, aerial hammocks and handstand in small groups. All levels welcome.",
-    "classesTitle": "Classes this season"
+    "classesTitle": "Classes this season",
+    "introImageAlt": "A woman sits gracefully on a black aerial hoop above a large black safety mat, one arm extended, with an aerial hammock and a palm in the background."
   },
   "schedule": {
     "title": "Weekly schedule",
