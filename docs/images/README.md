@@ -43,3 +43,9 @@ All photos on the site are **generated with AI** (Higgsfield) for this portfolio
 - **Used in:** `FamilyPage` → `PageIntro` with `imageLayout="side"`
 - **Prompt:** the family prompt with the hammock-tension paragraph ("Each hammock carries the full weight of its person: the fabric is pulled taut into a deep, tight U-shaped sling under the hips…"); exact final wording to be confirmed by Martyna.
 - **Lesson:** describing the visible signs of tension (straight bands in a V, tight U-shaped sling, tension folds, adult hanging lower than the child) works; "the hammock is taut" alone does not.
+
+### Adults intro — `adults-intro-*.webp`
+
+- **Tool / model:** Higgsfield, GPT Image 2.6 Sunburst, 4:3, chosen by Martyna (2026-11-29)
+- **Used in:** `AdultsPage` → `PageIntro` with `imageLayout="side"`
+- **Prompt:** the Adults hoop prompt (woman sitting on the bottom bar of a black aerial hoop, one hand on the hoop, other arm extended, light grey clothes, empty black hammock in the background); exact final wording to be confirmed by Martyna.

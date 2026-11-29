@@ -24,4 +24,6 @@ export const images = {
   kidsIntro: siteImage('kids-intro', [768, 1280, 1920], 1280),
   /** Family page, 4:3, mother and daughter in aerial hammocks. */
   familyIntro: siteImage('family-intro', [768, 1280, 1920], 1280),
+  /** Adults page, 4:3, woman on an aerial hoop. */
+  adultsIntro: siteImage('adults-intro', [768, 1280, 1920], 1280),
 } satisfies Record<string, SiteImage>;

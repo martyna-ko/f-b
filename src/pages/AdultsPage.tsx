@@ -1,4 +1,5 @@
 import { weeklySchedule } from '../content';
+import { images } from '../images';
 import { useLocale } from '../i18n/locale';
 import { ClassGrid } from '../sections/ClassGrid';
 import { PageIntro } from '../sections/PageIntro';
@@ -10,7 +11,12 @@ export function AdultsPage() {
   const { t } = useLocale();
   return (
     <>
-      <PageIntro title={t.adults.title} lead={t.adults.lead} tone="adults" />
+      <PageIntro
+        title={t.adults.title}
+        lead={t.adults.lead}
+        tone="adults"
+        image={{ ...images.adultsIntro, alt: t.adults.introImageAlt, caption: t.common.aiImage }}
+      />
       <Section title={t.adults.classesTitle}>
         <ClassGrid entries={weeklySchedule('adults')} />
       </Section>
