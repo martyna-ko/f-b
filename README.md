@@ -4,16 +4,18 @@ A design system, component library and responsive website for **Find Balans**, a
 
 > **Portfolio case study.** This project shows how human designers, developers and AI agents can work from one shared source of truth. Content is a snapshot of the 2026/27 season. Booking links go to the studio's real booking system (Fitssey).
 
+**Live site:** [martyna-kotynia-fb.netlify.app](https://martyna-kotynia-fb.netlify.app) · **Case study:** [summary](docs/case-study/README.md) and [full write-up](https://claude.ai/artifact/KmCa3kkeSL6dShGZ2gwHMo)
+
 ## What's inside
 
-| Part              | Tool                                                 | Status     |
-| ----------------- | ---------------------------------------------------- | ---------- |
-| Design tokens     | W3C DTCG format → CSS variables                      | planned    |
-| Component library | React + TypeScript                                   | planned    |
-| Component docs    | Storybook                                            | scaffolded |
-| Website           | React + Vite, English + Polish                       | scaffolded |
-| Quality checks    | TypeScript, Oxlint, Stylelint, Prettier, Vitest, axe | scaffolded |
-| CI / deploy       | GitHub Actions, Netlify                              | planned    |
+| Part              | Tool                                                 | Status |
+| ----------------- | ---------------------------------------------------- | ------ |
+| Design tokens     | W3C DTCG format → CSS variables                      | done   |
+| Component library | React + TypeScript                                   | done   |
+| Component docs    | Storybook                                            | done   |
+| Website           | React + Vite, English + Polish                       | done   |
+| Quality checks    | TypeScript, Oxlint, Stylelint, Prettier, Vitest, axe | done   |
+| CI / deploy       | GitHub Actions, Netlify                              | done   |
 
 ## Run it locally
 
